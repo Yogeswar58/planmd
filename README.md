@@ -158,7 +158,7 @@ sequenceDiagram
 
 ## Phased Implementation
 
-### Phase 1: Analysis MCP Server (Weeks 1-3)
+### Phase 1: Analysis MCP Server (Weeks To be estimated)
 > Expose existing 57 analysis utilities as MCP tools — **zero rewrite of analysis code**
 
 | Tool | Wraps | Priority |
@@ -186,7 +186,7 @@ async def smooth_spectrum(user_id, conversation_id, method="savgol", ...):
 
 ---
 
-### Phase 2: Data + Output MCP Servers (Weeks 3-5)
+### Phase 2: Data + Output MCP Servers (Weeks To be estimated)
 > Upload/fetch data + write results to Excel, PPT, PDF
 
 **Data MCP:**
@@ -222,7 +222,7 @@ async def write_excel(
 
 ---
 
-### Phase 3: Sensor Workflow via Host MCP (Weeks 5-8)
+### Phase 3: Sensor Workflow via Host MCP (Weeks To be estimated)
 > **Key insight:** The Host MCP already does UI automation. We just need to add **workflow recipes** for common sensor software.
 
 This is NOT building new hardware integration. It's creating **pre-built automation sequences** that the LLM can execute through the existing Host MCP tools:
@@ -274,7 +274,7 @@ async def scan_and_upload(
 
 ---
 
-### Phase 4: Vision MCP + Gateway + Public API (Weeks 8-12)
+### Phase 4: Vision MCP + Gateway + Public API (Weeks To be estimated)
 
 **Vision MCP** — wrap existing CNN/material ID:
 | Tool | Description |
@@ -308,7 +308,7 @@ print(report.download_url)
 
 ---
 
-### Phase 5: Frontend Migration (Weeks 12-16)
+### Phase 5: Frontend Migration (Weeks To be estimated)
 
 Replace LlamaIndex Orchestrator + 39 agents with MCP client in FastAPI backend:
 1. Feature flag: `USE_MCP_PIPELINE=true`
